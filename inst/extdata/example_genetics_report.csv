@@ -1,0 +1,16 @@
+gene,chr,cytoband,event_type,copy_number,description
+CCND1,chr11,11q13,GAIN,7,Cyclin D1 amplification - common breast cancer driver
+RELT,chr11,11q13,GAIN,7,Co-amplified with CCND1
+SERPINH1,chr11,11q13,GAIN,7,Co-amplified with CCND1
+WNT11,chr11,11q13,GAIN,7,Co-amplified with CCND1
+BRAF,chr7,7q34,GAIN,10,SND1-BRAF fusion - patient-specific
+RNF43,chr17,17q22,GAIN,7,Wnt signaling regulator
+PPM1D,chr17,17q23,GAIN,7,DNA damage response
+BRIP1,chr17,17q23,GAIN,6,BRCA1-interacting protein
+MYC,chr8,8q24,GAIN,3,8q gain - common breast cancer
+CHEK2,chr22,22q12,LOSS,0.4,DNA damage checkpoint - germline p.R117G
+TP53,chr17,17p13,LOSS,0.4,Tumor suppressor
+CDKN2A,chr9,9p21,LOSS,0.1,Cell cycle regulator
+CHEK1,chr11,11q24,LOSS,0.1,DNA damage checkpoint
+FANCD2,chr3,3p25,LOSS,0.4,Fanconi anemia pathway
+CDH1,chr16,16q22,LOSS,1.0,E-cadherin - luminal breast cancer marker (literature)

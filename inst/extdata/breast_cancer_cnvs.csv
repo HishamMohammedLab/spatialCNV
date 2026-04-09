@@ -1,0 +1,12 @@
+region_id,chr,start,end,cytoband,event_type,frequency_percent,key_genes,description
+1q_gain,chr1,142000000,249250621,1q21-44,GAIN,50,MCL1;BCL9;CKS1B,Entire 1q arm gain - most common breast cancer CNV
+8q_gain,chr8,117000000,146364022,8q22-24,GAIN,40,MYC;PVT1,Contains MYC oncogene
+11q13_gain,chr11,69000000,77000000,11q13,GAIN,15,CCND1;FGF3;FGF4;FGF19,Focal CCND1 amplification
+17q12_gain,chr17,37600000,38200000,17q12,GAIN,20,ERBB2;GRB7,HER2 amplification (HER2+ subtype)
+17q22_23_gain,chr17,58000000,75000000,17q22-23,GAIN,10,RNF43;PPM1D;BRIP1,DNA repair and Wnt signaling
+20q13_gain,chr20,50000000,64444167,20q13,GAIN,25,ZNF217;BCAS1,Late-stage progression marker
+8p_loss,chr8,0,45000000,8p,LOSS,35,CSMD1;NRG1,Often co-occurs with 8q gain
+16q_loss,chr16,46000000,90354753,16q12-24,LOSS,55,CDH1;CTCF,Luminal breast cancer hallmark
+17p_loss,chr17,0,25000000,17p13,LOSS,30,TP53;MAP2K4,TP53 region loss
+9p21_loss,chr9,20000000,25000000,9p21,LOSS,15,CDKN2A;CDKN2B,Cell cycle checkpoint loss
+13q_loss,chr13,32000000,115169878,13q14-34,LOSS,20,RB1;BRCA2,Tumor suppressor region

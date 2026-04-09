@@ -1,0 +1,5 @@
+^CONTEXT\.md$
+^FILE_MAP\.md$
+^Rplots\.pdf$
+^\.Rproj\.user$
+^.*\.Rproj$

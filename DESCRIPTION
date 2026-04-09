@@ -1,0 +1,32 @@
+Package: spatialCNV
+Title: CNV Detection for Sparse Spatial Transcriptomics Panels
+Version: 0.1.0
+Authors@R: person("Hisham", "Mohammed", role = c("aut", "cre"), email = "mohammeh@ohsu.edu")
+Author: Hisham Mohammed [aut, cre]
+Maintainer: Hisham Mohammed <mohammeh@ohsu.edu>
+Description: Expression-based CNV inference from sparse spatial transcriptomics
+    panels (CosMx, MERFISH, Xenium) using prior knowledge from genetics reports
+    and/or recurrent cancer CNV databases. Implements three probe design modes
+    (guided, pan-cancer, tiling), z-score normalization against diploid reference
+    cells, GMM-based classification, and comprehensive visualization including
+    spatial projections, heatmaps, and genome browser tracks.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends: R (>= 4.1.0)
+Imports:
+    Seurat (>= 5.0),
+    dplyr,
+    ggplot2,
+    pheatmap,
+    patchwork,
+    mclust,
+    rlang,
+    data.table
+Suggests:
+    GenomicRanges,
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+Config/testthat/edition: 3
